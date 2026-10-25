@@ -317,7 +317,7 @@
 {"n": "MANOSQUE", "lat": 43.85, "lon": 5.83357, "up": "UP Méditerranée", "geh": "GEH Durance"},
 {"n": "MARCENAC 1 et 2", "lat": 44.598268, "lon": 2.241822, "up": "UP Centre", "geh": "GEH Lot Truyère"},
 {"n": "MARCILLAC", "lat": 45.2159, "lon": 2.03764, "up": "UP Centre", "geh": "GEH Dordogne"},
-{"n": "MARCILLAC", "lat": 45.0237, "lon": 0.13344, "up": "UP Centre", "geh": "GEH BERGERAC"},
+{"n": "MARCILLAC", "lat": 45.0237, "lon": 0.13344, "up": "UP Centre", "geh": "GEH BERGERAC", "note": "Centrale SHEMA"},
 {"n": "MARCKOLSHEIM", "lat": 48.15372, "lon": 7.58952, "up": "UP Est", "geh": "GEH Rhin"},
 {"n": "MAREGES", "lat": 45.38983, "lon": 2.36508, "up": "UP Centre", "geh": "GEH Dordogne"},
 {"n": "MARTINEIX", "lat": 45.81632, "lon": 1.67493, "up": "UP Centre", "geh": "GEH Limoges"},
