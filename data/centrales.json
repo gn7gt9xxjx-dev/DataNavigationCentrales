@@ -438,7 +438,7 @@
 {"n": "RATEAUX", "lat": 45.887001, "lon": 6.7114, "up": "UP Alpes", "geh": "GEH Savoie Mont Blanc"},
 {"n": "REFRAIN", "lat": 47.18775, "lon": 6.87306, "up": "UP Est", "geh": "GEH Jura-Bourgogne"},
 {"n": "RETHEL", "lat": 49.50831, "lon": 4.36415, "up": "UP Est", "geh": "GEH Revin-St-Nicolas"},
-{"n": "REVIN", "lat": 49.92557, "lon": 4.61328, "up": "UP Est", "geh": "GEH Revin-St-Nicolas"},
+{"n": "REVIN", "lat": 49.92557, "lon": 4.61328, "up": "UP Est", "geh": "GEH Revin-St-Nicolas", "note": "Poste électrique"},
 {"n": "REVIN", "lat": 49.94397, "lon": 4.64327, "up": "UP Est", "geh": "GEH Revin-St-Nicolas"},
 {"n": "RHINAU", "lat": 48.28406, "lon": 7.67738, "up": "UP Est", "geh": "GEH Rhin"},
 {"n": "RHUE", "lat": 45.41487, "lon": 2.49921, "up": "UP Centre", "geh": "GEH Dordogne"},
