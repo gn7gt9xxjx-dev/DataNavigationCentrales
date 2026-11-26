@@ -587,6 +587,6 @@
 {"n": "CPT MARTIGUES-PONTEAU", "lat": 43.358402, "lon": 5.021321, "up": "Thermique", "geh": "CPT"},
 {"n": "CPT VAIRES SUR MARNE", "lat": 48.8724, "lon": 2.655403, "up": "Thermique", "geh": "CPT"},
 {"n": "LANGEVIN", "lat": -21.358063, "lon": 55.647188, "up": "SEI / PEI", "geh": "SEI", "r": "La Réunion"},
-{"n": "POSTE - SAINTE-ROSE", "lat": 16.313137, "lon": -61.703703, "note": "Poste électrique"},
+{"n": "POSTE - SAINTE-ROSE", "lat": 16.313137, "lon": -61.703703, "up": "SEI / PEI", "geh": "SEI", "note": "Poste électrique"},
 {"n": "POSTE - BLANCHET", "lat": 16.322563, "lon": -61.418313, "up": "SEI / PEI", "geh": "SEI", "note": "Poste électrique"}
 ]
