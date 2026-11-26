@@ -586,5 +586,6 @@
 {"n": "CPT GENNEVILLIERS", "lat": 48.937185, "lon": 2.261755, "up": "Thermique", "geh": "CPT"},
 {"n": "CPT MARTIGUES-PONTEAU", "lat": 43.358402, "lon": 5.021321, "up": "Thermique", "geh": "CPT"},
 {"n": "CPT VAIRES SUR MARNE", "lat": 48.8724, "lon": 2.655403, "up": "Thermique", "geh": "CPT"},
-{"n": "LANGEVIN", "lat": -21.358063, "lon": 55.647188, "up": "SEI / PEI", "geh": "SEI", "r": "La Réunion"}
+{"n": "LANGEVIN", "lat": -21.358063, "lon": 55.647188, "up": "SEI / PEI", "geh": "SEI", "r": "La Réunion"},
+{"n": "POSTE - SAINTE-ROSE", "lat": 16.313137, "lon": -61.703703, "note": "Poste électrique"}
 ]
